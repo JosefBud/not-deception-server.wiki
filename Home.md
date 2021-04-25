@@ -1,1 +1,1 @@
-Check the sidebar for a page index of the events sent by the WebSocket server
+Check the Table of Contents sidebar
