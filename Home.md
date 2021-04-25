@@ -1,1 +1,1 @@
-Welcome to the not-deception-server wiki!
+Check the sidebar for a page index of the events sent by the WebSocket server
